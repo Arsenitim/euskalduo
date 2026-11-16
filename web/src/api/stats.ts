@@ -21,7 +21,7 @@ export type AnswerResult = 'correct' | 'hinted' | 'wrong' | 'skipped';
  * section. exam: exam preparation. (Older versions sent "week" and "mix";
  * the server still accepts them for counters that were queued offline.)
  */
-export type PracticeMode = 'lesson' | 'topic' | 'listening' | 'exam';
+export type PracticeMode = 'lesson' | 'topic' | 'listening' | 'exam' | 'recent';
 /** What an answer belongs to (breakdown labels the server knows; see UsageStats::DIMENSIONS). */
 export interface AnswerTags {
   set?: string;

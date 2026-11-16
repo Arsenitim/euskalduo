@@ -60,8 +60,9 @@ type VocabularyKind = 'meaning-choice' | 'basque-choice' | 'spell' | 'type-meani
  * lesson: the whole catalogue, chosen for the learner ("Empezar").
  * collection: one sheet or topic (plus a little due review from elsewhere).
  * exam: the sets of an exam, every item circulating regardless of the review calendar.
+ * recent: the sheets that arrived lately ("Lo nuevo"), with the usual review weights.
  */
-export type Mode = { kind: 'lesson' } | { kind: 'collection'; setId: string } | { kind: 'exam'; setIds: string[] };
+export type Mode = { kind: 'lesson' } | { kind: 'collection'; setId: string } | { kind: 'exam' | 'recent'; setIds: string[] };
 
 export const ROUND_MAX = LESSON.length;
 export const MAX_OPTIONS = 4;
@@ -107,7 +108,7 @@ export function buildRound(input: RoundInput): Question[] {
   const wordPool = allItems.filter(isWordItem);
   const weight = (item: Item) => (mode.kind === 'exam' ? examWeight(stats[item.key]) : selectionWeight(stats[item.key], today));
 
-  const sourceSets = mode.kind === 'lesson' ? sets : sets.filter((s) => (mode.kind === 'exam' ? mode.setIds.includes(s.id) : s.id === mode.setId));
+  const sourceSets = mode.kind === 'lesson' ? sets : sets.filter((s) => (mode.kind === 'collection' ? s.id === mode.setId : mode.setIds.includes(s.id)));
   const sourceItems = sourceSets.flatMap(itemsOf);
   let length = roundLength(sourceItems.length);
   if (length === 0) return [];

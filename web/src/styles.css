@@ -473,6 +473,12 @@ a {
   background: linear-gradient(160deg, #fbe3ea, #ffffff 70%);
 }
 
+.action-recent {
+  background: linear-gradient(160deg, #fff3c4, #ffffff 70%);
+  grid-column: 1 / -1;
+  min-height: 0;
+}
+
 .action-topics {
   background: linear-gradient(160deg, #e3ecfb, #ffffff 70%);
 }
@@ -2789,6 +2795,7 @@ fieldset legend {
 }
 
 .shell .action-topics,
+.shell .action-recent,
 .shell .action-listen,
 .shell .action-exam {
   min-height: 0;
@@ -2802,6 +2809,14 @@ fieldset legend {
 
 .shell .action-topics {
   border-top-color: #2f8f5b;
+}
+
+.shell .action-recent {
+  border-top-color: var(--k-ochre);
+}
+
+.shell .action-recent .action-title {
+  color: #7a5200;
 }
 
 .shell .action-listen {

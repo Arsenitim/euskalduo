@@ -17,6 +17,7 @@ import { newMascotTracker, nextMascot, type MascotShow, type MascotTracker } fro
 import { buildRound, meaningsOf, pointsFor, retryPosition, retryQuestion, skillOf, starsFor, type Item, type Mode, type Question, type StoryBlock as StoryBlockQuestion } from '../questions';
 import { recordSkill, type LearnerState } from '../progress';
 import { recordAnswer, todayIso } from '../scheduler';
+import { recentSheets } from '../recent';
 import { recordStory, storyPoints, type StoryResult } from '../story';
 import { VoiceButton } from '../components/Voice';
 import { promptVoiceEntries, answerVoiceEntries } from '../voicePolicy';
@@ -51,13 +52,17 @@ export function parseMode(params: URLSearchParams, sets: HomeworkSet[], exams: E
     if (exam) return { kind: 'exam', setIds: exam.setIds.filter((sid) => sets.some((s) => s.id === sid)) };
     if (sets.some((s) => s.id === id)) return { kind: 'exam', setIds: [id] };
   }
+  if (modo === 'nuevo') {
+    const setIds = recentSheets(sets, todayIso()).map((s) => s.id);
+    if (setIds.length > 0) return { kind: 'recent', setIds };
+  }
   if (modo === 'mezcla') return { kind: 'lesson' };
   return null;
 }
 
 /** The practice mode as counted in the anonymous usage stats. */
 function practiceMode(mode: Mode): PracticeMode {
-  return mode.kind === 'lesson' ? 'lesson' : mode.kind === 'exam' ? 'exam' : 'topic';
+  return mode.kind === 'collection' ? 'topic' : mode.kind;
 }
 
 function newSession(sets: HomeworkSet[], mode: Mode, state: LearnerState, stories: Parameters<typeof buildRound>[0]['stories'], round: number): Session {
@@ -139,7 +144,7 @@ export function PracticePage({ lesson = false }: { lesson?: boolean }) {
     const scored = Object.values(current.firstTry);
     const stars = starsFor(sum(scored), scored.length);
     const today = todayIso();
-    const setIds = mode.kind === 'collection' ? [mode.setId] : mode.kind === 'exam' ? mode.setIds : [];
+    const setIds = mode.kind === 'collection' ? [mode.setId] : mode.kind === 'lesson' ? [] : mode.setIds;
     reportRound(today, { sets: setIds, stories: current.stories, mode: practiceMode(mode) });
     update((s) => {
       const updated = { ...s.sets };

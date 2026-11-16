@@ -4,7 +4,7 @@ import { Icon } from '../components/Icons';
 import { Landscape } from '../components/Landscape';
 import { OfflineNotice, UpdatePill } from '../components/Offline';
 import { useLearner } from '../LearnerContext';
-import { examPath, LESSON_PATH } from '../routes';
+import { examPath, LESSON_PATH, RECENT_PATH } from '../routes';
 import { todayIso } from '../scheduler';
 import { recommendStory } from '../story';
 
@@ -13,7 +13,7 @@ import { recommendStory } from '../story';
  * listening are there for when a child wants something specific.
  */
 export function HomePage() {
-  const { sets, topics, sheets, stories, exams, state } = useLearner();
+  const { sets, topics, sheets, recent, stories, exams, state } = useLearner();
   const name = state.displayName.trim();
   const today = todayIso();
   const hasMaterial = (sets ?? []).some((s) => s.entries.length > 0);
@@ -55,6 +55,14 @@ export function HomePage() {
                   </span>
                 </Link>
               ))}
+              {recent.length > 0 && (
+                <Link className="action-card action-recent" to={RECENT_PATH}>
+                  <span className="action-title">
+                    <Icon name="recent" /> {t('recent')}
+                  </span>
+                  <span className="action-sub">{t('recentHint', { titles: recentTitles(recent.map((s) => s.title)) })}</span>
+                </Link>
+              )}
               {topics.length + sheets.length > 0 && (
                 <Link className="action-card action-topics" to="/temas">
                   <span className="action-title">
@@ -77,4 +85,10 @@ export function HomePage() {
       </div>
     </div>
   );
+}
+
+/** At most three sheet titles, so the card stays short on a phone. */
+function recentTitles(titles: string[]): string {
+  const shown = titles.slice(0, 3).join(' · ');
+  return titles.length > 3 ? t('recentMore', { titles: shown, n: titles.length - 3 }) : shown;
 }

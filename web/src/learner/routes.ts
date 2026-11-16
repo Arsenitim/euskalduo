@@ -13,6 +13,9 @@ export function practicePath(set: HomeworkSet): string {
 /** The personalised mixed lesson ("Empezar"). */
 export const LESSON_PATH = '/leccion';
 
+/** Practice of the sheets that arrived lately ("Lo nuevo"). */
+export const RECENT_PATH = '/practicar?modo=nuevo';
+
 export function examPath(exam: Exam): string {
   return `/examen/${exam.id}`;
 }

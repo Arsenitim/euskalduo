@@ -182,7 +182,7 @@ in [`docs/IMPORT_FORMAT.md`](IMPORT_FORMAT.md) and
   `localStorage` (`euskalduo.stats.v1`) that it already sent them; there is no
   device id. Each answer and round is also counted per set or story (their
   public ids), exercise type, practice mode (lesson / topic / listening /
-  exam), online or offline, and installed app or browser tab; the server
+  exam / recent), online or offline, and installed app or browser tab; the server
   accepts only those fixed labels and ids of existing sets and stories. A browser signed in to the admin
   area stops counting (`euskalduo.stats.exclude.v1`), so our own testing is
   left out; **Admin → Usage** has a switch to count it again. Counters wait in `localStorage` (`euskalduo.stats.pending.v1`)

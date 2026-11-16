@@ -5,6 +5,7 @@ import { startStatsSync } from '../api/stats';
 import type { Exam, HomeworkSet, Story } from '../types';
 import { learnerSets } from './display';
 import { clearState, emptyState, loadState, saveState, type LearnerState } from './progress';
+import { recentSheets } from './recent';
 import { todayIso } from './scheduler';
 
 interface LearnerContextValue {
@@ -12,6 +13,8 @@ interface LearnerContextValue {
   sets: HomeworkSet[] | null;
   /** School sheets, by title (dates never decide the order). */
   sheets: HomeworkSet[];
+  /** Sheets that arrived in the last two weeks, newest first ("Lo nuevo"). */
+  recent: HomeworkSet[];
   /** Topics (days of the week, months, sentences…), by title. */
   topics: HomeworkSet[];
   /** Published listening stories with audio. */
@@ -83,6 +86,7 @@ export function LearnerProvider({ children }: { children: ReactNode }) {
     return {
       sets,
       sheets,
+      recent: recentSheets(sets ?? [], today),
       topics,
       stories,
       exams: activeExams,

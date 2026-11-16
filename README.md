@@ -16,7 +16,8 @@ and no pressure.
   listening works without sound, and everything works without pictures.
 - **Adaptive lessons:** spaced repetition favours mistakes and due words,
   brings in new words gradually, keeps big sheets from taking over, and mixes
-  exercise types. Topics and single sheets can also be practised on their own.
+  exercise types. Topics and single sheets can also be practised on their own, and
+  **Lo nuevo** practises the sheets that arrived in the last two weeks.
 - **Listening:** short stories inside lessons, longer ones in their own
   section, with replay, an optional transcript and translation, and Spanish
   or Russian questions.

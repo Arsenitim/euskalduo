@@ -52,7 +52,7 @@ Endpoints:
 | --- | --- | --- |
 | `GET /api/public/content` | anyone | One response with everything published: `sets` (with entries), `stories` (only those whose audio matches the current transcript, with `audio` URL and measured `durationMs`) and `exams`. `schemaVersion: 2`. No input, no cookies, no session. ETag for cheap revalidation. |
 | `POST /api/public/feedback` | anyone | Learner feedback (multipart: `message`, optional `name`, `page`, `viewport`, `screenshot`). Stored as files, rate-limited per IP, total size capped. The only learner request with a body, sent only from the feedback form. |
-| `POST /api/public/stats` | anyone | Anonymous usage counters (JSON: optional `day`, `newDevice`, `activeToday`, `activeWeek`, `answers`, `rounds`, `breakdown`), added to one row of totals per day (`usage_daily`) and, for `breakdown` (up to 100 `{dimension, key, answers, rounds}` rows: set id, story id, exercise type, mode, connection, display), to `usage_breakdown`; unknown labels and ids are ignored. Modes: `lesson`, `topic`, `listening`, `exam` (and the old `week`/`mix`, still accepted for queued counters). `day` (device date, for counters queued offline) is used if within the last 30 days or tomorrow, otherwise today (UTC). No id, no IP; each counter capped at 500 per request. |
+| `POST /api/public/stats` | anyone | Anonymous usage counters (JSON: optional `day`, `newDevice`, `activeToday`, `activeWeek`, `answers`, `rounds`, `breakdown`), added to one row of totals per day (`usage_daily`) and, for `breakdown` (up to 100 `{dimension, key, answers, rounds}` rows: set id, story id, exercise type, mode, connection, display), to `usage_breakdown`; unknown labels and ids are ignored. Modes: `lesson`, `topic`, `listening`, `exam`, `recent` (and the old `week`/`mix`, still accepted for queued counters). `day` (device date, for counters queued offline) is used if within the last 30 days or tomorrow, otherwise today (UTC). No id, no IP; each counter capped at 500 per request. |
 | `GET /api/admin/stats` | admin | Totals, the last 30 days, the last 8 weeks and the 30-day breakdowns for **Admin → Usage**. |
 | `GET /api/health` | anyone | Health check. |
 | `POST /api/admin/login`, `POST /api/admin/logout`, `GET /api/admin/session` | admin | Session login (JSON body required). |
@@ -179,6 +179,11 @@ and every item keeps its own id and progress.
   calendar: every item keeps circulating, weakest first (wrong 4 › unseen 3 ›
   box-weighted ≥ 1). Boxes and stars are recorded as usual, and the material
   stays in normal lessons.
+* **Lo nuevo** (`mode: recent`, `#/practicar?modo=nuevo`): like topic
+  practice, but over every sheet whose `receivedOn` is within the last 14
+  days (`learner/recent.ts`), with the usual review weights and no review
+  from elsewhere. The home card appears only while such sheets exist. This is
+  the only place a date chooses material; lessons never look at dates.
 * **Exercise types.** Basque → choose meaning; meaning (or picture) → choose
   Basque; spell with letter tiles (typed for terms > 14 letters); type the
   meaning (box ≥ 2); order a run of up to 5 items from an ordered group;

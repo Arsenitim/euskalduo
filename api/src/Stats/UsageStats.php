@@ -29,7 +29,7 @@ final class UsageStats
         'set' => null,
         'story' => null,
         'exercise' => ['meaning-choice', 'basque-choice', 'spell', 'type-meaning', 'word-build', 'order', 'sentence-build', 'grammar-choice', 'listening'],
-        'mode' => ['lesson', 'topic', 'listening', 'exam', 'week', 'mix'],
+        'mode' => ['lesson', 'topic', 'listening', 'exam', 'recent', 'week', 'mix'],
         'connection' => ['online', 'offline'],
         'display' => ['app', 'browser'],
     ];

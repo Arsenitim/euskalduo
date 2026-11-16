@@ -2,7 +2,7 @@
  * Small drawn icons for the learner menu, in the same ink line as the
  * mascots. They replace emoji, which look different on every phone.
  */
-export type IconName = 'topics' | 'listen' | 'progress' | 'settings' | 'feedback' | 'exam' | 'sound' | 'mute';
+export type IconName = 'topics' | 'listen' | 'progress' | 'settings' | 'feedback' | 'exam' | 'recent' | 'sound' | 'mute';
 
 const PATHS: Record<IconName, React.ReactNode> = {
   // A window with four shutters: one pane per topic.
@@ -41,6 +41,14 @@ const PATHS: Record<IconName, React.ReactNode> = {
       <path d="M6 2.5h9l3.5 3.5v15.5H6z" fill="#fff" strokeLinejoin="round" />
       <path d="M9 9.5h6.5M9 13h4" />
       <path d="m9.5 17 2 2 4-4.5" stroke="#1b5e33" strokeWidth="2.2" strokeLinejoin="round" />
+    </>
+  ),
+  // A fresh sheet with a sparkle: just arrived from school.
+  recent: (
+    <>
+      <path d="M4.5 5.5h9l3 3V21h-12z" fill="#fff" strokeLinejoin="round" />
+      <path d="M7.5 12h6M7.5 15.5h4.5" />
+      <path d="M18.5 1.8l1 2.7 2.7 1-2.7 1-1 2.7-1-2.7-2.7-1 2.7-1z" fill="#e0a21c" strokeLinejoin="round" />
     </>
   ),
   sound: (
