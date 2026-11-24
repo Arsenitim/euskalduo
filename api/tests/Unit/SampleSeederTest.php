@@ -48,16 +48,16 @@ final class SampleSeederTest extends TestCase
         $sampleDir = \dirname(self::samplePath('hiztegia-1-gaia.json'));
         $seeder->seedOnce($sampleDir);
 
-        self::assertSame(['ASTEGUNAK', 'Esaldiak · Frases', 'Gramatika · Gramática', 'HILABETEAK', 'Formación de palabras · Hitz motak'], $seeder->seedTopicsOnce($sampleDir.'/topics'));
+        self::assertSame(['ASTEGUNAK', 'Esaldiak · Frases', 'Gramatika · Gramática', 'HILABETEAK', 'Formación de palabras · Hitz motak', 'ZENBAKIAK'], $seeder->seedTopicsOnce($sampleDir.'/topics'));
         $published = $sets->publishedContent();
-        self::assertSame(['sheet', 'sheet', 'topic', 'topic', 'topic'], array_column($published, 'kind'), 'Sheets first, then topics.');
+        self::assertSame(['sheet', 'sheet', 'topic', 'topic', 'topic', 'topic'], array_column($published, 'kind'), 'Sheets first, then topics.');
         self::assertSame(['HILABETEAK ETA ASTEGUNAK', 'HIZTEGIA (1.Gaia)'], array_column(\array_slice($published, 0, 2), 'title'), 'By title, not by date.');
-        self::assertSame([null, null, null], array_column(\array_slice($published, 2), 'receivedOn'));
+        self::assertSame([null, null, null, null], array_column(\array_slice($published, 2), 'receivedOn'));
         self::assertFalse($published[2]['sample']);
         self::assertSame(['astelehena', 'asteartea'], \array_slice(array_column($published[2]['entries'], 'id'), 0, 2));
 
         self::assertSame([], $seeder->seedTopicsOnce($sampleDir.'/topics'));
-        self::assertCount(7, $sets->listSummaries(), 'the two structured topics wait as drafts');
+        self::assertCount(8, $sets->listSummaries(), 'the two structured topics wait as drafts');
     }
 
     public function testWeeksAreSeededOncePerFileWithTheirOwnDates(): void
@@ -68,7 +68,7 @@ final class SampleSeederTest extends TestCase
         $weekDir = \dirname(self::samplePath('hiztegia-1-gaia.json')).'/weeks';
 
         self::assertSame(
-            ['Hitz motak, izan eta denborazkoak', 'HIZTEGIA (2. Maila)', 'Lexikoa: Denborazkoak', 'HIZTEGIA (DENBORAZKOAK)'],
+            ['Hitz motak, izan eta denborazkoak', 'HIZTEGIA (2. Maila)', 'Lexikoa: Denborazkoak', 'IZAN aditza lehenaldian', 'IZENONDOAK SORTZEKO ATZIZKIAK', 'IZENORDAINAK', 'ZENBAKIAK 0–10.000', 'HIZTEGIA (DENBORAZKOAK)'],
             $seeder->seedWeeksOnce($weekDir),
         );
         $byTitle = array_column($sets->publishedContent(), null, 'title');
@@ -102,8 +102,10 @@ final class SampleSeederTest extends TestCase
         $sets = new SetRepository($db);
         $seeder = new SampleSeeder($db, $sets, new ImportValidator());
         $dir = \dirname(self::samplePath('hiztegia-1-gaia.json')).'/topics';
-        self::assertSame(['Esaldiak · Frases', 'Gramatika · Gramática', 'Formación de palabras · Hitz motak'], $seeder->seedTopicsOnce($dir));
-        $sets->delete($sets->publishedContent()[0]['id']);
+        self::assertSame(['Esaldiak · Frases', 'Gramatika · Gramática', 'Formación de palabras · Hitz motak', 'ZENBAKIAK'], $seeder->seedTopicsOnce($dir));
+        foreach ($sets->publishedContent() as $published) {
+            $sets->delete($published['id']);
+        }
         self::assertSame([], $seeder->seedTopicsOnce($dir));
         self::assertSame([], $sets->publishedContent());
     }

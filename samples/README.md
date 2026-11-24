@@ -56,6 +56,14 @@ deleted, and they never overwrite real content.
       ("Mahaia: ___" → hura), examples kept in capitals as printed.
     * `izenondoak-atzizkiak` — the 25 adjectives with -tsu / -ti / -dun, in
       column order, each with its base word (`formation`).
+  * `2026-11-24-zenbakiak.json` — the numbers chart (photo of 2026-11-24):
+    0–100 row by row (each row an ordered group, as on the chart), the
+    hundreds (101, 200–900, 1000), the thousands (1100, 2000–10000) and the
+    five signs (gehiago, gutxiago, berdin, handiagoa, txikiagoa). Spelling as
+    printed (`hamazortzi`; the note mentions `hemezortzi`). Prompts are plain
+    digits (`2000`, not `2.000`) so they are easy to type; the signs use
+    words, because the validator rejects `<` and `>`.
+* `topics/zenbakiak.json` — the same 126 entries as a permanent category.
 * `homework.schema.json` — JSON Schema describing the import format.
 
 Editorial additions made by the developer and worth a human check:
