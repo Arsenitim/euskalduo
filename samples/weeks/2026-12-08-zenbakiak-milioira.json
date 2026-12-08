@@ -1,0 +1,1558 @@
+{
+  "schemaVersion": 2,
+  "kind": "sheet",
+  "title": "ZENBAKIAK 0–1.000.000",
+  "receivedOn": "2026-12-08",
+  "description": "La lista de los números del cole: del 0 al 100 uno a uno, las centenas, y mil, dos mil, diez mil, cien mil y un millón.",
+  "groups": [
+    {
+      "key": "r0",
+      "title": "0–10",
+      "ordered": true
+    },
+    {
+      "key": "r1",
+      "title": "11–20",
+      "ordered": true
+    },
+    {
+      "key": "r2",
+      "title": "21–30",
+      "ordered": true
+    },
+    {
+      "key": "r3",
+      "title": "31–40",
+      "ordered": true
+    },
+    {
+      "key": "r4",
+      "title": "41–50",
+      "ordered": true
+    },
+    {
+      "key": "r5",
+      "title": "51–60",
+      "ordered": true
+    },
+    {
+      "key": "r6",
+      "title": "61–70",
+      "ordered": true
+    },
+    {
+      "key": "r7",
+      "title": "71–80",
+      "ordered": true
+    },
+    {
+      "key": "r8",
+      "title": "81–90",
+      "ordered": true
+    },
+    {
+      "key": "r9",
+      "title": "91–100",
+      "ordered": true
+    },
+    {
+      "key": "ehunekoak",
+      "title": "EHUNEKOAK",
+      "ordered": true
+    },
+    {
+      "key": "handiak",
+      "title": "MILATIK MILIOIRA",
+      "ordered": true
+    }
+  ],
+  "entries": [
+    {
+      "id": "n0",
+      "basque": "huts",
+      "translations": {
+        "es": [
+          "0"
+        ],
+        "ru": [
+          "0"
+        ]
+      },
+      "group": "r0",
+      "note": "También se dice «zero»."
+    },
+    {
+      "id": "n1",
+      "basque": "bat",
+      "translations": {
+        "es": [
+          "1"
+        ],
+        "ru": [
+          "1"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n2",
+      "basque": "bi",
+      "translations": {
+        "es": [
+          "2"
+        ],
+        "ru": [
+          "2"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n3",
+      "basque": "hiru",
+      "translations": {
+        "es": [
+          "3"
+        ],
+        "ru": [
+          "3"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n4",
+      "basque": "lau",
+      "translations": {
+        "es": [
+          "4"
+        ],
+        "ru": [
+          "4"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n5",
+      "basque": "bost",
+      "translations": {
+        "es": [
+          "5"
+        ],
+        "ru": [
+          "5"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n6",
+      "basque": "sei",
+      "translations": {
+        "es": [
+          "6"
+        ],
+        "ru": [
+          "6"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n7",
+      "basque": "zazpi",
+      "translations": {
+        "es": [
+          "7"
+        ],
+        "ru": [
+          "7"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n8",
+      "basque": "zortzi",
+      "translations": {
+        "es": [
+          "8"
+        ],
+        "ru": [
+          "8"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n9",
+      "basque": "bederatzi",
+      "translations": {
+        "es": [
+          "9"
+        ],
+        "ru": [
+          "9"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n10",
+      "basque": "hamar",
+      "translations": {
+        "es": [
+          "10"
+        ],
+        "ru": [
+          "10"
+        ]
+      },
+      "group": "r0"
+    },
+    {
+      "id": "n11",
+      "basque": "hamaika",
+      "translations": {
+        "es": [
+          "11"
+        ],
+        "ru": [
+          "11"
+        ]
+      },
+      "group": "r1"
+    },
+    {
+      "id": "n12",
+      "basque": "hamabi",
+      "translations": {
+        "es": [
+          "12"
+        ],
+        "ru": [
+          "12"
+        ]
+      },
+      "group": "r1"
+    },
+    {
+      "id": "n13",
+      "basque": "hamahiru",
+      "translations": {
+        "es": [
+          "13"
+        ],
+        "ru": [
+          "13"
+        ]
+      },
+      "group": "r1"
+    },
+    {
+      "id": "n14",
+      "basque": "hamalau",
+      "translations": {
+        "es": [
+          "14"
+        ],
+        "ru": [
+          "14"
+        ]
+      },
+      "group": "r1"
+    },
+    {
+      "id": "n15",
+      "basque": "hamabost",
+      "translations": {
+        "es": [
+          "15"
+        ],
+        "ru": [
+          "15"
+        ]
+      },
+      "group": "r1"
+    },
+    {
+      "id": "n16",
+      "basque": "hamasei",
+      "translations": {
+        "es": [
+          "16"
+        ],
+        "ru": [
+          "16"
+        ]
+      },
+      "group": "r1"
+    },
+    {
+      "id": "n17",
+      "basque": "hamazazpi",
+      "translations": {
+        "es": [
+          "17"
+        ],
+        "ru": [
+          "17"
+        ]
+      },
+      "group": "r1"
+    },
+    {
+      "id": "n18",
+      "basque": "hamazortzi",
+      "translations": {
+        "es": [
+          "18"
+        ],
+        "ru": [
+          "18"
+        ]
+      },
+      "group": "r1",
+      "note": "También se dice «hemezortzi»."
+    },
+    {
+      "id": "n19",
+      "basque": "hemeretzi",
+      "translations": {
+        "es": [
+          "19"
+        ],
+        "ru": [
+          "19"
+        ]
+      },
+      "group": "r1"
+    },
+    {
+      "id": "n20",
+      "basque": "hogei",
+      "translations": {
+        "es": [
+          "20"
+        ],
+        "ru": [
+          "20"
+        ]
+      },
+      "group": "r1"
+    },
+    {
+      "id": "n21",
+      "basque": "hogeita bat",
+      "translations": {
+        "es": [
+          "21"
+        ],
+        "ru": [
+          "21"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n22",
+      "basque": "hogeita bi",
+      "translations": {
+        "es": [
+          "22"
+        ],
+        "ru": [
+          "22"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n23",
+      "basque": "hogeita hiru",
+      "translations": {
+        "es": [
+          "23"
+        ],
+        "ru": [
+          "23"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n24",
+      "basque": "hogeita lau",
+      "translations": {
+        "es": [
+          "24"
+        ],
+        "ru": [
+          "24"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n25",
+      "basque": "hogeita bost",
+      "translations": {
+        "es": [
+          "25"
+        ],
+        "ru": [
+          "25"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n26",
+      "basque": "hogeita sei",
+      "translations": {
+        "es": [
+          "26"
+        ],
+        "ru": [
+          "26"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n27",
+      "basque": "hogeita zazpi",
+      "translations": {
+        "es": [
+          "27"
+        ],
+        "ru": [
+          "27"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n28",
+      "basque": "hogeita zortzi",
+      "translations": {
+        "es": [
+          "28"
+        ],
+        "ru": [
+          "28"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n29",
+      "basque": "hogeita bederatzi",
+      "translations": {
+        "es": [
+          "29"
+        ],
+        "ru": [
+          "29"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n30",
+      "basque": "hogeita hamar",
+      "translations": {
+        "es": [
+          "30"
+        ],
+        "ru": [
+          "30"
+        ]
+      },
+      "group": "r2"
+    },
+    {
+      "id": "n31",
+      "basque": "hogeita hamaika",
+      "translations": {
+        "es": [
+          "31"
+        ],
+        "ru": [
+          "31"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n32",
+      "basque": "hogeita hamabi",
+      "translations": {
+        "es": [
+          "32"
+        ],
+        "ru": [
+          "32"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n33",
+      "basque": "hogeita hamahiru",
+      "translations": {
+        "es": [
+          "33"
+        ],
+        "ru": [
+          "33"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n34",
+      "basque": "hogeita hamalau",
+      "translations": {
+        "es": [
+          "34"
+        ],
+        "ru": [
+          "34"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n35",
+      "basque": "hogeita hamabost",
+      "translations": {
+        "es": [
+          "35"
+        ],
+        "ru": [
+          "35"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n36",
+      "basque": "hogeita hamasei",
+      "translations": {
+        "es": [
+          "36"
+        ],
+        "ru": [
+          "36"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n37",
+      "basque": "hogeita hamazazpi",
+      "translations": {
+        "es": [
+          "37"
+        ],
+        "ru": [
+          "37"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n38",
+      "basque": "hogeita hamazortzi",
+      "translations": {
+        "es": [
+          "38"
+        ],
+        "ru": [
+          "38"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n39",
+      "basque": "hogeita hemeretzi",
+      "translations": {
+        "es": [
+          "39"
+        ],
+        "ru": [
+          "39"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n40",
+      "basque": "berrogei",
+      "translations": {
+        "es": [
+          "40"
+        ],
+        "ru": [
+          "40"
+        ]
+      },
+      "group": "r3"
+    },
+    {
+      "id": "n41",
+      "basque": "berrogeita bat",
+      "translations": {
+        "es": [
+          "41"
+        ],
+        "ru": [
+          "41"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n42",
+      "basque": "berrogeita bi",
+      "translations": {
+        "es": [
+          "42"
+        ],
+        "ru": [
+          "42"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n43",
+      "basque": "berrogeita hiru",
+      "translations": {
+        "es": [
+          "43"
+        ],
+        "ru": [
+          "43"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n44",
+      "basque": "berrogeita lau",
+      "translations": {
+        "es": [
+          "44"
+        ],
+        "ru": [
+          "44"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n45",
+      "basque": "berrogeita bost",
+      "translations": {
+        "es": [
+          "45"
+        ],
+        "ru": [
+          "45"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n46",
+      "basque": "berrogeita sei",
+      "translations": {
+        "es": [
+          "46"
+        ],
+        "ru": [
+          "46"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n47",
+      "basque": "berrogeita zazpi",
+      "translations": {
+        "es": [
+          "47"
+        ],
+        "ru": [
+          "47"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n48",
+      "basque": "berrogeita zortzi",
+      "translations": {
+        "es": [
+          "48"
+        ],
+        "ru": [
+          "48"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n49",
+      "basque": "berrogeita bederatzi",
+      "translations": {
+        "es": [
+          "49"
+        ],
+        "ru": [
+          "49"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n50",
+      "basque": "berrogeita hamar",
+      "translations": {
+        "es": [
+          "50"
+        ],
+        "ru": [
+          "50"
+        ]
+      },
+      "group": "r4"
+    },
+    {
+      "id": "n51",
+      "basque": "berrogeita hamaika",
+      "translations": {
+        "es": [
+          "51"
+        ],
+        "ru": [
+          "51"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n52",
+      "basque": "berrogeita hamabi",
+      "translations": {
+        "es": [
+          "52"
+        ],
+        "ru": [
+          "52"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n53",
+      "basque": "berrogeita hamahiru",
+      "translations": {
+        "es": [
+          "53"
+        ],
+        "ru": [
+          "53"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n54",
+      "basque": "berrogeita hamalau",
+      "translations": {
+        "es": [
+          "54"
+        ],
+        "ru": [
+          "54"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n55",
+      "basque": "berrogeita hamabost",
+      "translations": {
+        "es": [
+          "55"
+        ],
+        "ru": [
+          "55"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n56",
+      "basque": "berrogeita hamasei",
+      "translations": {
+        "es": [
+          "56"
+        ],
+        "ru": [
+          "56"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n57",
+      "basque": "berrogeita hamazazpi",
+      "translations": {
+        "es": [
+          "57"
+        ],
+        "ru": [
+          "57"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n58",
+      "basque": "berrogeita hamazortzi",
+      "translations": {
+        "es": [
+          "58"
+        ],
+        "ru": [
+          "58"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n59",
+      "basque": "berrogeita hemeretzi",
+      "translations": {
+        "es": [
+          "59"
+        ],
+        "ru": [
+          "59"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n60",
+      "basque": "hirurogei",
+      "translations": {
+        "es": [
+          "60"
+        ],
+        "ru": [
+          "60"
+        ]
+      },
+      "group": "r5"
+    },
+    {
+      "id": "n61",
+      "basque": "hirurogeita bat",
+      "translations": {
+        "es": [
+          "61"
+        ],
+        "ru": [
+          "61"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n62",
+      "basque": "hirurogeita bi",
+      "translations": {
+        "es": [
+          "62"
+        ],
+        "ru": [
+          "62"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n63",
+      "basque": "hirurogeita hiru",
+      "translations": {
+        "es": [
+          "63"
+        ],
+        "ru": [
+          "63"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n64",
+      "basque": "hirurogeita lau",
+      "translations": {
+        "es": [
+          "64"
+        ],
+        "ru": [
+          "64"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n65",
+      "basque": "hirurogeita bost",
+      "translations": {
+        "es": [
+          "65"
+        ],
+        "ru": [
+          "65"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n66",
+      "basque": "hirurogeita sei",
+      "translations": {
+        "es": [
+          "66"
+        ],
+        "ru": [
+          "66"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n67",
+      "basque": "hirurogeita zazpi",
+      "translations": {
+        "es": [
+          "67"
+        ],
+        "ru": [
+          "67"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n68",
+      "basque": "hirurogeita zortzi",
+      "translations": {
+        "es": [
+          "68"
+        ],
+        "ru": [
+          "68"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n69",
+      "basque": "hirurogeita bederatzi",
+      "translations": {
+        "es": [
+          "69"
+        ],
+        "ru": [
+          "69"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n70",
+      "basque": "hirurogeita hamar",
+      "translations": {
+        "es": [
+          "70"
+        ],
+        "ru": [
+          "70"
+        ]
+      },
+      "group": "r6"
+    },
+    {
+      "id": "n71",
+      "basque": "hirurogeita hamaika",
+      "translations": {
+        "es": [
+          "71"
+        ],
+        "ru": [
+          "71"
+        ]
+      },
+      "group": "r7"
+    },
+    {
+      "id": "n72",
+      "basque": "hirurogeita hamabi",
+      "translations": {
+        "es": [
+          "72"
+        ],
+        "ru": [
+          "72"
+        ]
+      },
+      "group": "r7"
+    },
+    {
+      "id": "n73",
+      "basque": "hirurogeita hamahiru",
+      "translations": {
+        "es": [
+          "73"
+        ],
+        "ru": [
+          "73"
+        ]
+      },
+      "group": "r7"
+    },
+    {
+      "id": "n74",
+      "basque": "hirurogeita hamalau",
+      "translations": {
+        "es": [
+          "74"
+        ],
+        "ru": [
+          "74"
+        ]
+      },
+      "group": "r7"
+    },
+    {
+      "id": "n75",
+      "basque": "hirurogeita hamabost",
+      "translations": {
+        "es": [
+          "75"
+        ],
+        "ru": [
+          "75"
+        ]
+      },
+      "group": "r7"
+    },
+    {
+      "id": "n76",
+      "basque": "hirurogeita hamasei",
+      "translations": {
+        "es": [
+          "76"
+        ],
+        "ru": [
+          "76"
+        ]
+      },
+      "group": "r7"
+    },
+    {
+      "id": "n77",
+      "basque": "hirurogeita hamazazpi",
+      "translations": {
+        "es": [
+          "77"
+        ],
+        "ru": [
+          "77"
+        ]
+      },
+      "group": "r7"
+    },
+    {
+      "id": "n78",
+      "basque": "hirurogeita hamazortzi",
+      "translations": {
+        "es": [
+          "78"
+        ],
+        "ru": [
+          "78"
+        ]
+      },
+      "group": "r7",
+      "note": "La hoja imprime «hirurogeita zortzi» por error."
+    },
+    {
+      "id": "n79",
+      "basque": "hirurogeita hemeretzi",
+      "translations": {
+        "es": [
+          "79"
+        ],
+        "ru": [
+          "79"
+        ]
+      },
+      "group": "r7",
+      "note": "La hoja imprime «hirurogeita bederatzi» por error."
+    },
+    {
+      "id": "n80",
+      "basque": "laurogei",
+      "translations": {
+        "es": [
+          "80"
+        ],
+        "ru": [
+          "80"
+        ]
+      },
+      "group": "r7"
+    },
+    {
+      "id": "n81",
+      "basque": "laurogeita bat",
+      "translations": {
+        "es": [
+          "81"
+        ],
+        "ru": [
+          "81"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n82",
+      "basque": "laurogeita bi",
+      "translations": {
+        "es": [
+          "82"
+        ],
+        "ru": [
+          "82"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n83",
+      "basque": "laurogeita hiru",
+      "translations": {
+        "es": [
+          "83"
+        ],
+        "ru": [
+          "83"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n84",
+      "basque": "laurogeita lau",
+      "translations": {
+        "es": [
+          "84"
+        ],
+        "ru": [
+          "84"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n85",
+      "basque": "laurogeita bost",
+      "translations": {
+        "es": [
+          "85"
+        ],
+        "ru": [
+          "85"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n86",
+      "basque": "laurogeita sei",
+      "translations": {
+        "es": [
+          "86"
+        ],
+        "ru": [
+          "86"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n87",
+      "basque": "laurogeita zazpi",
+      "translations": {
+        "es": [
+          "87"
+        ],
+        "ru": [
+          "87"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n88",
+      "basque": "laurogeita zortzi",
+      "translations": {
+        "es": [
+          "88"
+        ],
+        "ru": [
+          "88"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n89",
+      "basque": "laurogeita bederatzi",
+      "translations": {
+        "es": [
+          "89"
+        ],
+        "ru": [
+          "89"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n90",
+      "basque": "laurogeita hamar",
+      "translations": {
+        "es": [
+          "90"
+        ],
+        "ru": [
+          "90"
+        ]
+      },
+      "group": "r8"
+    },
+    {
+      "id": "n91",
+      "basque": "laurogeita hamaika",
+      "translations": {
+        "es": [
+          "91"
+        ],
+        "ru": [
+          "91"
+        ]
+      },
+      "group": "r9"
+    },
+    {
+      "id": "n92",
+      "basque": "laurogeita hamabi",
+      "translations": {
+        "es": [
+          "92"
+        ],
+        "ru": [
+          "92"
+        ]
+      },
+      "group": "r9"
+    },
+    {
+      "id": "n93",
+      "basque": "laurogeita hamahiru",
+      "translations": {
+        "es": [
+          "93"
+        ],
+        "ru": [
+          "93"
+        ]
+      },
+      "group": "r9"
+    },
+    {
+      "id": "n94",
+      "basque": "laurogeita hamalau",
+      "translations": {
+        "es": [
+          "94"
+        ],
+        "ru": [
+          "94"
+        ]
+      },
+      "group": "r9"
+    },
+    {
+      "id": "n95",
+      "basque": "laurogeita hamabost",
+      "translations": {
+        "es": [
+          "95"
+        ],
+        "ru": [
+          "95"
+        ]
+      },
+      "group": "r9"
+    },
+    {
+      "id": "n96",
+      "basque": "laurogeita hamasei",
+      "translations": {
+        "es": [
+          "96"
+        ],
+        "ru": [
+          "96"
+        ]
+      },
+      "group": "r9"
+    },
+    {
+      "id": "n97",
+      "basque": "laurogeita hamazazpi",
+      "translations": {
+        "es": [
+          "97"
+        ],
+        "ru": [
+          "97"
+        ]
+      },
+      "group": "r9"
+    },
+    {
+      "id": "n98",
+      "basque": "laurogeita hamazortzi",
+      "translations": {
+        "es": [
+          "98"
+        ],
+        "ru": [
+          "98"
+        ]
+      },
+      "group": "r9"
+    },
+    {
+      "id": "n99",
+      "basque": "laurogeita hemeretzi",
+      "translations": {
+        "es": [
+          "99"
+        ],
+        "ru": [
+          "99"
+        ]
+      },
+      "group": "r9",
+      "note": "La hoja imprime «laurogeita bederatzi» por error."
+    },
+    {
+      "id": "n100",
+      "basque": "ehun",
+      "translations": {
+        "es": [
+          "100"
+        ],
+        "ru": [
+          "100"
+        ]
+      },
+      "group": "r9"
+    },
+    {
+      "id": "n200",
+      "basque": "berrehun",
+      "translations": {
+        "es": [
+          "200"
+        ],
+        "ru": [
+          "200"
+        ]
+      },
+      "group": "ehunekoak"
+    },
+    {
+      "id": "n300",
+      "basque": "hirurehun",
+      "translations": {
+        "es": [
+          "300"
+        ],
+        "ru": [
+          "300"
+        ]
+      },
+      "group": "ehunekoak"
+    },
+    {
+      "id": "n400",
+      "basque": "laurehun",
+      "translations": {
+        "es": [
+          "400"
+        ],
+        "ru": [
+          "400"
+        ]
+      },
+      "group": "ehunekoak"
+    },
+    {
+      "id": "n500",
+      "basque": "bostehun",
+      "translations": {
+        "es": [
+          "500"
+        ],
+        "ru": [
+          "500"
+        ]
+      },
+      "group": "ehunekoak"
+    },
+    {
+      "id": "n600",
+      "basque": "seiehun",
+      "translations": {
+        "es": [
+          "600"
+        ],
+        "ru": [
+          "600"
+        ]
+      },
+      "group": "ehunekoak"
+    },
+    {
+      "id": "n700",
+      "basque": "zazpiehun",
+      "translations": {
+        "es": [
+          "700"
+        ],
+        "ru": [
+          "700"
+        ]
+      },
+      "group": "ehunekoak"
+    },
+    {
+      "id": "n800",
+      "basque": "zortziehun",
+      "translations": {
+        "es": [
+          "800"
+        ],
+        "ru": [
+          "800"
+        ]
+      },
+      "group": "ehunekoak"
+    },
+    {
+      "id": "n900",
+      "basque": "bederatziehun",
+      "translations": {
+        "es": [
+          "900"
+        ],
+        "ru": [
+          "900"
+        ]
+      },
+      "group": "ehunekoak"
+    },
+    {
+      "id": "n1000",
+      "basque": "mila",
+      "translations": {
+        "es": [
+          "1000"
+        ],
+        "ru": [
+          "1000"
+        ]
+      },
+      "group": "handiak"
+    },
+    {
+      "id": "n2000",
+      "basque": "bi mila",
+      "translations": {
+        "es": [
+          "2000"
+        ],
+        "ru": [
+          "2000"
+        ]
+      },
+      "group": "handiak"
+    },
+    {
+      "id": "n10000",
+      "basque": "hamar mila",
+      "translations": {
+        "es": [
+          "10000"
+        ],
+        "ru": [
+          "10000"
+        ]
+      },
+      "group": "handiak"
+    },
+    {
+      "id": "n100000",
+      "basque": "ehun mila",
+      "translations": {
+        "es": [
+          "100000"
+        ],
+        "ru": [
+          "100000"
+        ]
+      },
+      "group": "handiak"
+    },
+    {
+      "id": "n1000000",
+      "basque": "milioi bat",
+      "translations": {
+        "es": [
+          "1000000"
+        ],
+        "ru": [
+          "1000000"
+        ]
+      },
+      "group": "handiak"
+    }
+  ]
+}

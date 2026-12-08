@@ -68,7 +68,7 @@ final class SampleSeederTest extends TestCase
         $weekDir = \dirname(self::samplePath('hiztegia-1-gaia.json')).'/weeks';
 
         self::assertSame(
-            ['Hitz motak, izan eta denborazkoak', 'HIZTEGIA (2. Maila)', 'Lexikoa: Denborazkoak', 'IZAN aditza lehenaldian', 'IZENONDOAK SORTZEKO ATZIZKIAK', 'IZENORDAINAK', 'ZENBAKIAK 0–10.000', 'HIZTEGIA (DENBORAZKOAK)'],
+            ['Hitz motak, izan eta denborazkoak', 'HIZTEGIA (2. Maila)', 'Lexikoa: Denborazkoak', 'IZAN aditza lehenaldian', 'IZENONDOAK SORTZEKO ATZIZKIAK', 'IZENORDAINAK', 'ZENBAKIAK 0–10.000', 'ZENBAKIAK 0–1.000.000', 'HIZTEGIA (DENBORAZKOAK)'],
             $seeder->seedWeeksOnce($weekDir),
         );
         $byTitle = array_column($sets->publishedContent(), null, 'title');

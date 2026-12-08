@@ -63,6 +63,13 @@ deleted, and they never overwrite real content.
     printed (`hamazortzi`; the note mentions `hemezortzi`). Prompts are plain
     digits (`2000`, not `2.000`) so they are easy to type; the signs use
     words, because the validator rejects `<` and `>`.
+  * `2026-12-08-zenbakiak-milioira.json` — the numbers list (photo of
+    2026-12-08): 0–100 one by one (grouped in rows of ten like the chart),
+    200–900, and 1000, 2000, 10000, 100000 and 1000000 (`milioi bat`). 0 is
+    `huts` here (the chart had `zero`). Printing slips fixed, with a note on
+    the entry: 78 `Hirurogeita zortzi`, 79 `Hirurogeita bederatzi` and 99
+    `Laurogeita bederatzi` → `hamazortzi` / `hemeretzi` forms. Not added to
+    the `zenbakiak` topic, which existing installs would not pick up.
 * `topics/zenbakiak.json` — the same 126 entries as a permanent category.
 * `homework.schema.json` — JSON Schema describing the import format.
 
